@@ -1,0 +1,255 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+	:root {
+		--background: 248 250 252;
+		--foreground: 23 32 51;
+		--card: 255 255 255;
+		--card-foreground: 23 32 51;
+		--popover: 255 255 255;
+		--popover-foreground: 23 32 51;
+		--primary: 33 135 73;
+		--primary-foreground: 255 255 255;
+		--primary-hover: 26 116 62;
+		--secondary: 241 245 249;
+		--secondary-foreground: 23 32 51;
+		--muted: 241 245 249;
+		--muted-foreground: 100 116 139;
+		--accent: 241 245 249;
+		--accent-foreground: 23 32 51;
+		/* Solid destructive buttons use a darker red so white text keeps 4.5:1 in both themes. */
+		--destructive: 194 62 62;
+		--destructive-foreground: 255 255 255;
+		--destructive-hover: 168 48 48;
+		--border: 226 232 240;
+		--input: 226 232 240;
+		--ring: 33 135 73;
+		--radius: 0.75rem;
+
+		--surface: 255 255 255;
+		--sidebar: 255 255 255;
+		--sidebar-foreground: 23 32 51;
+		--canvas: 248 250 252;
+		--graph-bg: 248 250 252;
+		--navy: 23 32 51;
+		--ink: 23 32 51;
+		--overlay: 23 32 51;
+		--on-accent: 255 255 255;
+
+		--slate-50: 248 250 252;
+		--slate-100: 241 245 249;
+		--slate-200: 226 232 240;
+		--slate-300: 203 213 225;
+		--slate-400: 148 163 184;
+		--slate-500: 100 116 139;
+		--slate-600: 71 85 105;
+		--slate-700: 51 65 85;
+		--slate-800: 30 41 59;
+		--slate-900: 15 23 42;
+		--slate-950: 2 6 23;
+
+		--success: 33 135 73;
+		--success-fg: 26 107 59;
+		--info: 40 120 240;
+		--info-fg: 31 93 187;
+		--info-strong: 31 93 187;
+		--info-strong-hover: 25 79 163;
+		--warning: 197 138 34;
+		--warning-fg: 148 102 22;
+		--warning-contrast: 26 19 3;
+		--danger: 217 75 75;
+		--danger-fg: 179 53 53;
+
+		--chart-neutral: 148 163 184;
+		--chart-grid: 226 232 240;
+		--chart-text: 100 116 139;
+		--chart-cursor: 241 245 249;
+		--tooltip-bg: 255 255 255;
+		--tooltip-border: 226 232 240;
+		--tooltip-shadow: 0 4px 14px rgba(23, 32, 51, 0.1);
+		--graph-dot: 203 213 225;
+		--graph-edge: 148 163 184;
+		--dot-grid: 203 213 225;
+		--scrollbar: 203 213 225;
+		--rf-control-bg: 255 255 255;
+		--rf-control-border: 226 232 240;
+		--rf-control-hover: 248 250 252;
+		--rf-control-color: 23 32 51;
+
+		--shadow-card: 0 1px 2px rgba(23, 32, 51, 0.04), 0 4px 16px rgba(23, 32, 51, 0.04);
+		--shadow-panel: 0 1px 3px rgba(23, 32, 51, 0.06), 0 12px 32px rgba(23, 32, 51, 0.07);
+	}
+
+	.dark {
+		--background: 11 17 32;
+		--foreground: 248 250 252;
+		--card: 23 32 51;
+		--card-foreground: 248 250 252;
+		--popover: 23 32 51;
+		--popover-foreground: 248 250 252;
+		--primary: 33 135 73;
+		--primary-foreground: 255 255 255;
+		--primary-hover: 26 116 62;
+		--secondary: 30 44 66;
+		--secondary-foreground: 248 250 252;
+		--muted: 30 44 66;
+		--muted-foreground: 168 179 199;
+		--accent: 30 44 66;
+		--accent-foreground: 248 250 252;
+		--destructive: 194 62 62;
+		--destructive-foreground: 255 255 255;
+		--destructive-hover: 168 48 48;
+		--border: 42 53 72;
+		--input: 42 53 72;
+		--ring: 40 120 240;
+
+		--surface: 23 32 51;
+		--sidebar: 17 24 39;
+		--sidebar-foreground: 248 250 252;
+		--canvas: 11 17 32;
+		--graph-bg: 11 17 32;
+		--navy: 248 250 252;
+		--ink: 37 58 92;
+		--overlay: 2 6 15;
+		--on-accent: 255 255 255;
+
+		--slate-50: 27 40 61;
+		--slate-100: 30 44 66;
+		--slate-200: 42 53 72;
+		--slate-300: 58 76 105;
+		--slate-400: 130 145 168;
+		--slate-500: 168 179 199;
+		--slate-600: 203 213 225;
+		--slate-700: 226 233 243;
+		--slate-800: 241 246 252;
+		--slate-900: 248 250 252;
+		--slate-950: 255 255 255;
+
+		--success: 33 135 73;
+		--success-fg: 122 223 159;
+		--info: 40 120 240;
+		--info-fg: 130 182 255;
+		--info-strong: 31 93 187;
+		--info-strong-hover: 25 79 163;
+		--warning: 217 164 65;
+		--warning-fg: 242 200 121;
+		--warning-contrast: 26 19 3;
+		--danger: 224 96 96;
+		--danger-fg: 255 154 154;
+
+		--chart-neutral: 130 145 168;
+		--chart-grid: 42 53 72;
+		--chart-text: 168 179 199;
+		--chart-cursor: 30 44 66;
+		--tooltip-bg: 23 32 51;
+		--tooltip-border: 42 53 72;
+		--tooltip-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+		--graph-dot: 42 53 72;
+		--graph-edge: 130 145 168;
+		--dot-grid: 42 53 72;
+		--scrollbar: 58 76 105;
+		--rf-control-bg: 23 32 51;
+		--rf-control-border: 42 53 72;
+		--rf-control-hover: 30 44 66;
+		--rf-control-color: 248 250 252;
+
+		--shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35), 0 6px 20px rgba(0, 0, 0, 0.28);
+		--shadow-panel: 0 2px 6px rgba(0, 0, 0, 0.4), 0 18px 44px rgba(0, 0, 0, 0.38);
+	}
+
+	* {
+		@apply border-border;
+	}
+
+	html {
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+		text-rendering: optimizeLegibility;
+		background-color: rgb(var(--canvas));
+	}
+
+	body {
+		@apply bg-background font-sans text-foreground;
+		font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+		background-color: rgb(var(--canvas));
+	}
+
+	::selection {
+		background: rgb(var(--success) / 0.22);
+	}
+}
+
+@layer utilities {
+	.dot-grid {
+		background-image: radial-gradient(circle, rgb(var(--dot-grid)) 1px, transparent 1px);
+		background-size: 18px 18px;
+	}
+
+	.subtle-scroll {
+		scrollbar-width: thin;
+		scrollbar-color: rgb(var(--scrollbar)) transparent;
+	}
+
+	.subtle-scroll::-webkit-scrollbar {
+		width: 6px;
+		height: 6px;
+	}
+
+	.subtle-scroll::-webkit-scrollbar-thumb {
+		background: rgb(var(--scrollbar));
+		border-radius: 999px;
+	}
+
+	.subtle-scroll::-webkit-scrollbar-track {
+		background: transparent;
+	}
+}
+
+.react-flow__node {
+	font-family: inherit;
+}
+
+.react-flow__controls {
+	border-radius: 10px;
+	overflow: hidden;
+	border: 1px solid rgb(var(--rf-control-border));
+	box-shadow: var(--shadow-card);
+}
+
+.react-flow__controls-button {
+	background: rgb(var(--rf-control-bg));
+	border-bottom: 1px solid rgb(var(--rf-control-border));
+	color: rgb(var(--rf-control-color));
+}
+
+.react-flow__controls-button:hover {
+	background: rgb(var(--rf-control-hover));
+}
+
+.react-flow__controls-button svg {
+	fill: currentColor;
+}
+
+.react-flow__minimap {
+	border-radius: 10px;
+	overflow: hidden;
+	border: 1px solid rgb(var(--rf-control-border));
+	background: rgb(var(--graph-bg));
+}
+
+.react-flow__attribution {
+	display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}
