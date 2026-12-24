@@ -24,9 +24,7 @@ def _is_loopback_hostname(hostname: str | None) -> bool:
         return False
     if address.is_loopback:
         return True
-    return isinstance(address, ipaddress.IPv6Address) and bool(
-        address.ipv4_mapped and address.ipv4_mapped.is_loopback
-    )
+    return isinstance(address, ipaddress.IPv6Address) and bool(address.ipv4_mapped and address.ipv4_mapped.is_loopback)
 
 
 def _parse_hostname(value: str | None) -> str | None:
