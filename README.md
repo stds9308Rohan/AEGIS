@@ -525,4 +525,4 @@ Handover checklist:
 - [ ] licence files and localized notices remain intact
 - [ ] README and handover notes match observed behaviour
 
-For upstream architecture and configuration reference beyond this handover guide, see the [Open WebUI project](https://github.com/open-webui/open-webui) and its [documentation](https://docs.openwebui.com/). Upstream documentation may describe Open WebUI defaults rather than AEGIS-specific branding or local demo behavior.
+For upstream architecture and configuration reference beyond this handover guide, see the [Open WebUI project](https://github.com/open-webui/open-webui) and its [documentation](https://docs.openwebui.com/). Upstream documentation may describe Open WebUI defaults rather than AEGIS-specific branding or local demo .
